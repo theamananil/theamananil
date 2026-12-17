@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 84" width="1200" height="84" role="img" aria-label="Build. Solve. Create. Repeat.">
+  <defs>
+    <pattern id="fdots-dark" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#f0f6fc" fill-opacity="0.065"/>
+    </pattern>
+    <clipPath id="footer-clip-dark">
+      <rect x="1" y="1" width="1198" height="82" rx="14"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#footer-clip-dark)">
+    <rect x="1" y="1" width="1198" height="82" rx="14" fill="#161b22"/>
+    <rect x="1" y="1" width="1198" height="82" fill="url(#fdots-dark)"/>
+  </g>
+  <rect x="1" y="1" width="1198" height="82" rx="14" fill="none" stroke="#30363d" stroke-width="1.25"/>
+  <g stroke="#2dd4bf" stroke-width="1.75" fill="none" stroke-linecap="square" opacity="0.75"><path d="M12 20 V12 H20"/><path d="M1180 12 H1188 V20"/><path d="M12 64 V72 H20"/><path d="M1180 72 H1188 V64"/></g>
+
+  <line x1="64" y1="42" x2="368" y2="42" stroke="#30363d" stroke-width="1"/>
+  <polygon points="376,42 381,37 386,42 381,47" fill="#2dd4bf"/>
+
+  <text x="600" y="46.5" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" font-weight="700" letter-spacing="3.2" fill="#f0f6fc" text-anchor="middle">BUILD <tspan fill="#2dd4bf">·</tspan> SOLVE <tspan fill="#2dd4bf">·</tspan> CREATE <tspan fill="#2dd4bf">·</tspan> REPEAT</text>
+
+  <polygon points="814,42 819,37 824,42 819,47" fill="#2dd4bf"/>
+  <line x1="832" y1="42" x2="1136" y2="42" stroke="#30363d" stroke-width="1"/>
+</svg>

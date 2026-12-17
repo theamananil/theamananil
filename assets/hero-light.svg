@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Aman Anil — Software engineer and systems architect · Bengaluru, India">
+  <defs>
+    <linearGradient id="hero-bg-light" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#ffffff"/>
+    </linearGradient>
+    <pattern id="dots-light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#0f172a" fill-opacity="0.06"/>
+    </pattern>
+    <clipPath id="hero-clip-light">
+      <rect x="1" y="1" width="1198" height="318" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#hero-clip-light)">
+    <rect x="1" y="1" width="1198" height="318" rx="16" fill="url(#hero-bg-light)"/>
+    <rect x="1" y="1" width="1198" height="318" fill="url(#dots-light)"/>
+    <circle cx="1100" cy="40" r="240" fill="#0d9488" fill-opacity="0.045"/>
+    <circle cx="140" cy="290" r="200" fill="#0284c7" fill-opacity="0.04"/>
+  </g>
+  <rect x="1" y="1" width="1198" height="318" rx="16" fill="none" stroke="#d0d7de" stroke-width="1.5"/>
+  <g stroke="#0d9488" stroke-width="1.75" fill="none" stroke-linecap="square" opacity="0.75"><path d="M14 24 V14 H24"/><path d="M1176 14 H1186 V24"/><path d="M14 296 V306 H24"/><path d="M1176 306 H1186 V296"/></g>
+
+  <!-- Top Telemetry Bar -->
+  <text x="48" y="39" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" letter-spacing="2.2" fill="#64748b">SYS.00 // PROFILE ARCHITECTURE</text>
+  <rect x="886" y="21" width="266" height="26" rx="13" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1"/>
+  <circle cx="904" cy="34" r="4" fill="#0d9488">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="904" cy="34" r="4" fill="none" stroke="#0d9488" stroke-width="1.2">
+    <animate attributeName="r" values="4;8;4" dur="2.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.7;0;0.7" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="918" y="38" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#0f766e">OPEN TO SELECT ENGAGEMENTS</text>
+  <line x1="48" y1="58" x2="1152" y2="58" stroke="#e2e8f0" stroke-width="1"/>
+
+  <!-- Left Identity Zone -->
+  <rect x="48" y="92" width="3.5" height="16" rx="1.75" fill="#0d9488"/>
+  <text x="62" y="104.5" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" font-weight="700" letter-spacing="2.2" fill="#0f766e">SOFTWARE ENGINEER &amp; SYSTEMS ARCHITECT</text>
+
+  <text x="48" y="176" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="62" font-weight="800" letter-spacing="-1.6" fill="#0f172a">Aman Anil</text>
+
+  <rect x="48" y="198" width="54" height="3" rx="1.5" fill="#0d9488"/>
+  <line x1="112" y1="199.5" x2="626" y2="199.5" stroke="#e2e8f0" stroke-width="1"/>
+
+  <!-- Location Pin -->
+  <g transform="translate(48, 220)" fill="none" stroke="#0d9488" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M7 13.5C7 13.5 12 9.4 12 5.5A5 5 0 0 0 2 5.5C2 9.4 7 13.5 7 13.5Z"/>
+    <circle cx="7" cy="5.5" r="1.6"/>
+  </g>
+  <text x="70" y="231" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15.5" font-weight="600" fill="#475569">Bengaluru, India</text>
+
+  <!-- Core Scope Strip -->
+  <text x="48" y="274" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" letter-spacing="1.6" fill="#64748b">FULL-STACK  ·  PRACTICAL AI  ·  DATA PLATFORMS  ·  SECURITY</text>
+
+  <!-- Right Systems Topology Panel -->
+  <rect x="672" y="78" width="480" height="216" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1.25"/>
+  <circle cx="693" cy="97" r="3" fill="#d0d7de"/>
+  <circle cx="704" cy="97" r="3" fill="#d0d7de"/>
+  <circle cx="715" cy="97" r="3" fill="#0d9488"/>
+  <text x="730" y="101" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="1.8" fill="#64748b">ARCHITECTURE // STACK LAYERS</text>
+  <text x="1132" y="101" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" fill="#0f766e" text-anchor="end">24H REPLY</text>
+  <line x1="672" y1="115" x2="1152" y2="115" stroke="#e2e8f0" stroke-width="1"/>
+
+  <!-- Vertical Bus Spine -->
+  <line x1="704" y1="144" x2="704" y2="267" stroke="#0d9488" stroke-width="1.5" stroke-opacity="0.4"/>
+  <circle cx="704" cy="144" r="2.6" fill="#0d9488">
+    <animate attributeName="cy" values="144;267;144" dur="4.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.9;0.4;0.9" dur="4.2s" repeatCount="indefinite"/>
+  </circle>
+
+  <circle cx="704" cy="144" r="3.5" fill="#ffffff" stroke="#0d9488" stroke-width="1.75"/><line x1="708" y1="144" x2="722" y2="144" stroke="#d0d7de" stroke-width="1.25"/><rect x="722" y="128" width="410" height="32" rx="6" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/><text x="735" y="148" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#0f766e">01</text><text x="762" y="148" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.6" fill="#0f172a">SOFTWARE</text><text x="1119" y="148" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#64748b" text-anchor="end">Next.js · TS · Django · Flutter</text><circle cx="704" cy="185" r="3.5" fill="#ffffff" stroke="#0d9488" stroke-width="1.75"/><line x1="708" y1="185" x2="722" y2="185" stroke="#d0d7de" stroke-width="1.25"/><rect x="722" y="169" width="410" height="32" rx="6" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/><text x="735" y="189" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#0f766e">02</text><text x="762" y="189" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.6" fill="#0f172a">AI</text><text x="1119" y="189" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#64748b" text-anchor="end">LLMs · Agents · RAG Pipelines</text><circle cx="704" cy="226" r="3.5" fill="#ffffff" stroke="#0d9488" stroke-width="1.75"/><line x1="708" y1="226" x2="722" y2="226" stroke="#d0d7de" stroke-width="1.25"/><rect x="722" y="210" width="410" height="32" rx="6" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/><text x="735" y="230" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#0f766e">03</text><text x="762" y="230" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.6" fill="#0f172a">DATA</text><text x="1119" y="230" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#64748b" text-anchor="end">PostgreSQL · Supabase · Redis · ETL</text><circle cx="704" cy="267" r="3.5" fill="#ffffff" stroke="#0d9488" stroke-width="1.75"/><line x1="708" y1="267" x2="722" y2="267" stroke="#d0d7de" stroke-width="1.25"/><rect x="722" y="251" width="410" height="32" rx="6" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/><text x="735" y="271" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" fill="#0f766e">04</text><text x="762" y="271" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.6" fill="#0f172a">INFRA &amp; SEC</text><text x="1119" y="271" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" fill="#64748b" text-anchor="end">Linux · Docker · CI/CD · OWASP</text>
+</svg>

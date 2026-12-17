@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 264 26" width="264" height="26" role="img" aria-label="Open to select engagements">
+  <rect x="0.5" y="0.5" width="263" height="25" rx="12.5" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1"/>
+  <circle cx="17" cy="13" r="3.5" fill="#0d9488">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="30" y="16.8" font-family="'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" letter-spacing="1.1" fill="#0f766e">OPEN TO SELECT ENGAGEMENTS</text>
+</svg>
