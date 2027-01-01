@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="104" viewBox="0 0 780 104">
+  <style>
+    rect{fill:#f6f8fc;stroke:#d7e0ef}
+    text{font-family:Arial,sans-serif;fill:#40516a;font-size:15px}
+    .title{font-size:18px;font-weight:bold;fill:#111b2e}
+    path{stroke:#2563eb}
+    @media(prefers-color-scheme:dark){
+      rect{fill:#101621;stroke:#283752}
+      text{fill:#bac9e0}
+      .title{fill:#f0f5ff}
+      path{stroke:#699aff}
+    }
+  </style>
+  <rect x="2" y="2" width="776" height="100" rx="14"/>
+  <g transform="translate(98 0)" text-anchor="middle"><text class="title" style="font-size:30px" y="49">90%+</text><text y="75">On-time delivery</text></g>
+  <g transform="translate(293 0)" text-anchor="middle"><text class="title" style="font-size:30px" y="49">99.5%+</text><text y="75">Uptime</text></g>
+<path opacity=".35" d="M195 26v52"/>
+  <g transform="translate(488 0)" text-anchor="middle"><text class="title" style="font-size:30px" y="49">30+</text><text y="75">Domains secured</text></g>
+<path opacity=".35" d="M390 26v52"/>
+  <g transform="translate(683 0)" text-anchor="middle"><text class="title" style="font-size:30px" y="49">95%+</text><text y="75">Email deliverability</text></g>
+<path opacity=".35" d="M585 26v52"/>
+</svg>

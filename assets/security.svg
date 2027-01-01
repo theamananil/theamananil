@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="224" viewBox="0 0 256 224">
+  <style>
+    rect{fill:#f6f8fc;stroke:#d7e0ef}
+    text{font-family:Arial,sans-serif;fill:#40516a;font-size:15px}
+    .title{font-size:18px;font-weight:bold;fill:#111b2e}
+    path{stroke:#2563eb}
+    .tag{fill:#e4edff;stroke:none}
+    .label{fill:#1545a4;font-size:14px;font-weight:bold}
+    @media(prefers-color-scheme:dark){
+      .tag{fill:#192d50}
+      .label{fill:#a5c7ff}
+      rect{fill:#101621;stroke:#283752}
+      text{fill:#bac9e0}
+      .title{fill:#f0f5ff}
+      path{stroke:#699aff}
+    }
+  </style>
+  <rect x="2" y="2" width="252" height="220" rx="14"/>
+  <path transform="translate(113 17) scale(1.25)" fill="none" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" d="M12 2 3 5v6q0 7 9 11 9-4 9-11V5Z M8 11l3 3 5-5"/>
+  <g text-anchor="middle" transform="translate(128 72)">
+    <text class="title">Security</text>
+    <text y="27">I protect APIs from abuse and</text>
+    <text y="48">domains from email spoofing.</text>
+    <rect class="tag" x="-79" y="64" width="158" height="27" rx="13.5"/>
+    <text class="label" y="82">Web &amp; API Security</text>
+    <rect class="tag" x="-86" y="98" width="172" height="27" rx="13.5"/>
+    <text class="label" y="116">DNS &amp; Email Security</text>
+  </g>
+</svg>

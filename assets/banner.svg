@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="248" viewBox="0 0 960 248">
+  <title>Aman Anil — Cyber Security Generalist &amp; Software Engineer</title>
+  <defs>
+    <ellipse id="ring" cx="83" cy="0" rx="67" ry="92"/>
+    <g id="quarter">
+      <use href="#ring"/>
+      <use href="#ring" transform="rotate(6)"/>
+      <use href="#ring" transform="rotate(12)"/>
+      <use href="#ring" transform="rotate(18)"/>
+      <use href="#ring" transform="rotate(24)"/>
+      <use href="#ring" transform="rotate(30)"/>
+      <use href="#ring" transform="rotate(36)"/>
+      <use href="#ring" transform="rotate(42)"/>
+      <use href="#ring" transform="rotate(48)"/>
+      <use href="#ring" transform="rotate(54)"/>
+      <use href="#ring" transform="rotate(60)"/>
+      <use href="#ring" transform="rotate(66)"/>
+      <use href="#ring" transform="rotate(72)"/>
+      <use href="#ring" transform="rotate(78)"/>
+      <use href="#ring" transform="rotate(84)"/>
+    </g>
+  </defs>
+  <rect width="960" height="248" rx="16" fill="#0a0c11"/>
+  <g transform="translate(760 124) rotate(-32) scale(1.26 .74)" fill="none" stroke="#548bff" stroke-width="1.45">
+    <use href="#quarter"/>
+    <use href="#quarter" transform="rotate(90)"/>
+    <use href="#quarter" transform="rotate(180)"/>
+    <use href="#quarter" transform="rotate(270)"/>
+  </g>
+  <path d="M46 54h28" stroke="#548bff" stroke-width="4"/>
+  <text x="88" y="60" font-family="Consolas, monospace" font-size="17" letter-spacing="2" fill="#a7bfff">BENGALURU, IN</text>
+  <g font-family="Arial, sans-serif">
+    <text x="41" y="151" font-size="88" font-weight="bold" letter-spacing="-4" fill="#fafafa">Aman Anil<tspan fill="#548bff">.</tspan></text>
+    <text x="46" y="201" font-size="23" fill="#cdd2dd">Cyber Security Generalist &amp; Software Engineer</text>
+  </g>
+</svg>
